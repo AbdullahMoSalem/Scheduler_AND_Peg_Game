@@ -1,0 +1,9 @@
+# Haskell build output
+*.hi
+*.o
+dist-newstyle/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/

@@ -1,0 +1,5 @@
+Description:
+Logic & functional programming projects: a TA proctoring scheduler in Prolog (backtracking search) and a peg-board game engine in Haskell.
+
+Topics:
+prolog  haskell  functional-programming  logic-programming  constraint-solving

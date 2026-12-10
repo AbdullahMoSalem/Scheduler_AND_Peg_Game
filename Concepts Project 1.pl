@@ -1,5 +1,5 @@
 assign_proctors(AllTAs,Quizzes,TeachingSchedule,ProctoringSchedule):-
-	free_schedule(AllTas, TeachingSchedule, FreeSchedule),!,
+	free_schedule(AllTAs, TeachingSchedule, FreeSchedule),!,
 	assign_quizzes(Quizzes, FreeSchedule, ProctoringSchedule).
  
 free_schedule(AllTAs , TeachingSchedule , FreeSchedule):-

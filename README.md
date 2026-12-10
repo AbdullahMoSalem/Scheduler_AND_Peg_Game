@@ -2,7 +2,6 @@
 
 Two small projects written for a Concepts of Programming Languages course at the German University in Cairo: a constraint-based scheduler in **Prolog** and a board-game engine in **Haskell**.
 
-> Team: [add teammates' names, or remove this line if it was solo work]
 
 ---
 
